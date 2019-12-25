@@ -1,4 +1,4 @@
-# Our main dependencies, and how we use them:
+**Our main dependencies, and how we use them:**
 
 ## Frontend
 **Shards React**
