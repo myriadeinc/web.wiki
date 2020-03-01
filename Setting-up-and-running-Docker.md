@@ -17,5 +17,7 @@ sudo usermod -aG docker $USER
 ## Running Docker
 In the devtools/local folder, run `make up`
 
+Note that Docker-Compose only takes care of the backend cluster, so you will still need to run `npm run start:dev` to get the frontend up and running.
+
 ## Building for production
 In the devtools/local folder, run `make dev`
