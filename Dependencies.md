@@ -25,3 +25,6 @@ For [Font Awesome](https://fontawesome.com/start), we're sticking to using the C
 _Import example_
 
 _Use example_
+
+## API
+[JWT](https://jwt.io/) is used to send information between the client and server.
