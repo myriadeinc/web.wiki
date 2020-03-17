@@ -7,7 +7,7 @@ This page currently covers how to set up Docker on Linux.
 2. Install Docker for Linux or Mac. A future todo is to enable support for Docker on Windows Enterprise.
 3. Enter the config directory for Docker: `cd devtools/local`
 4. Change the environment variable in `config.env`
-5. Export the environment variable for the project root folder: `export MYRIADE_ROOT=/dir_to_folder`
+5. Export the environment variable for the project root folder: `export MYRIADE_ROOT=/dir_to_folder`. *note*: No spaces between the environment variable and the path.
 6. Set up a docker group and add yourself to it:
 ```
 sudo groupadd docker
