@@ -1,6 +1,7 @@
 # Welcome to the web wiki
 _We are currently in the process of documenting our repositories. Sorry about the dust!_
-This is thre wiki for myriade.io, the website and web application for Myriade. It is a React app, managed with Webpack.
+
+This is the wiki for myriade.io, the website and web application for Myriade. It is a React app, managed with Webpack.
 
 ### Setup:
 We use forking and pull requests to keep the code organized and to be able to better track what's going on.
